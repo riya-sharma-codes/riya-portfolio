@@ -86,6 +86,7 @@ export const EXPERIENCE = {
 };
 
 export const EDUCATION = [
+  { title: "PG Certificate in Strategic Product Management", detail: "IIT Roorkee", period: "In progress", icon: GraduationCap },
   { title: "BSc (Hons) Computer Science", detail: "Birmingham City University, UK · 2:1", period: "2018 – 2021", icon: GraduationCap },
   { title: "Be10x Certification", detail: "Professional certification", period: "Certificate", icon: Award },
 ];
