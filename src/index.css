@@ -9,3 +9,81 @@ html {
   background: #05060a;
   color-scheme: dark;
 }
+/*
+  Notched device support (R10.2, R10.3). Any viewport-pinned surface — the mobile
+  climber band, the deck position indicator and every overlay — carries `.pinned`
+  so it is offset by the device safe-area insets on all four edges. The fallback of
+  0px keeps the utility inert on hardware that reports no insets, and the insets
+  resolve correctly in landscape on notched hardware (where left/right are non-zero),
+  keeping interactive controls clear of the system interface.
+*/
+.pinned {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+}
+
+/*
+  Coarse-pointer touch targets (R10.4). On a Touch_Device every interactive control
+  resolves to at least a 44 x 44 CSS px hit area. The `min-*` floor only grows a
+  control that is smaller than the target, so controls already at or above 44 px are
+  untouched. Applied through the primary-pointer query so fine-pointer (mouse) layouts
+  keep their denser sizing.
+*/
+@media (pointer: coarse) {
+  a[href],
+  button,
+  input,
+  select,
+  textarea,
+  summary,
+  [role="button"],
+  [role="link"],
+  [role="tab"],
+  [role="menuitem"],
+  [role="option"],
+  [tabindex]:not([tabindex="-1"]) {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
+/*
+  Visible focus indicator (R15.9). Every interactive element shows a focus ring
+  on keyboard focus only (`:focus-visible`, so a mouse click leaves no ring).
+  The colour is the active theme's `focusRing` token, published as `--focus-ring`
+  on the page root by `Portfolio.jsx`, so the ring stays token-driven and
+  theme-aware with no literal colour in the component tree. The token is chosen
+  to clear 3:1 against the adjacent surface (Property 4 / R15.8); the fallback
+  keeps the ring visible before the variable is set.
+*/
+:focus-visible {
+  outline: 2px solid var(--focus-ring, currentColor);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/*
+  Skip link (R15.8). The first focusable element on the page; it is clipped
+  off-screen until focused, then pins to the top-left so a keyboard user can
+  jump straight past the chrome to `#main`.
+*/
+.skip-link {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  transform: translateY(-120%);
+  transition: transform 0.18s ease;
+  margin: 0.5rem;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  background: var(--focus-ring, #2dd4bf);
+  color: var(--focus-ring-on, #05060a);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}

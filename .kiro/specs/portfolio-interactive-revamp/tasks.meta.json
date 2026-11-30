@@ -1,0 +1,1561 @@
+{
+  "pbtResults": {
+    "2.7 Write property test for Deep_Link round trip": {
+      "status": "passed",
+      "lastRunTimestamp": 1791266243584
+    },
+    "2.8 Write property test for Deep_Link rejection": {
+      "status": "passed",
+      "lastRunTimestamp": 1791267972696
+    },
+    "4.11 Write property test for the Device_Chrome lock biconditional": {
+      "status": "passed",
+      "lastRunTimestamp": 1791286254129
+    },
+    "4.14 Write property test for token contrast floors": {
+      "status": "passed",
+      "lastRunTimestamp": 1791351510086
+    }
+  },
+  "executionHistory": {
+    "**Supply the three missing screenshots** — `crm-home.png`, `business-ops-web.png`, `ocr-web.png`. Highest-value gap: `ocr-vision` is the hackathon-winning project and currently shows no evidence at all. Drop files in `src/assets/shots/` once task 16.1 moves the pipeline there. _Requirements: 1.1_": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640157
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998584709
+      }
+    ],
+    "**Supply the resume PDF** — served from `public/resume-riya-sharma-<yyyy-mm>.pdf`. _Requirements: 5.2, 5.3_": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640196
+      }
+    ],
+    "**Supply the GitHub profile URL** for the new `PROFILE.github` field. _Requirements: 5.1_": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640223
+      }
+    ],
+    "**Supply the Open Graph images** — one 1200×630 site card under 300 KB, plus one per project at `public/og/<id>.png`. _Requirements: 6.3, 6.7_": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640244
+      }
+    ],
+    "**Confirm public reachability and the internal-tool label** for `business-ops` and `ocr-vision`, so `deployment.isPublic` and `deployment.label` state something true. The invented `ops-console.app/...` and `ocr-vision.app/...` addresses are deleted either way. _Requirements: 3.1, 3.2, 3.4_": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640271
+      }
+    ],
+    "1.1 Correct the Deep_Link Glossary entry and remaining fragment wording": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640296
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197656441
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197742313
+      }
+    ],
+    "2.1 Stand up the test runner": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640324
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197660475
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791198359066
+      }
+    ],
+    "2.2 Extract content constants into `src/data/`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640362
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791198369005
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791200402343
+      }
+    ],
+    "2.3 Extract theme tokens into `src/theme/`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640382
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791200412142
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791203282631
+      }
+    ],
+    "2.4 Implement `src/lib/deepLink.js` and `src/lib/motion.js`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640405
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791203292078
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791203659905
+      }
+    ],
+    "2.5 Add `src/lib/flags.js` with `FLAGS = { terminal: false }`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640428
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791198374405
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791200407626
+      }
+    ],
+    "2.6 Write `scripts/check-tokens.mjs` and wire `prebuild`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640453
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791203687343
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791262175260
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791262195575
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791265962865
+      }
+    ],
+    "2.7 Write property test for Deep_Link round trip": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640477
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791265969338
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791268989987
+      }
+    ],
+    "2.8 Write property test for Deep_Link rejection": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640503
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791265970519
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791268990912
+      }
+    ],
+    "2.9 Write property test for theme token parity": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640526
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791203296801
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791203664313
+      }
+    ],
+    "3. Checkpoint — foundation": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640548
+      },
+      {
+        "executionId": "079dba97-8da5-4ae9-8e75-203cc614c2d4",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791369573247
+      }
+    ],
+    "4.1 Extend the Project data model": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640572
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791203301061
+      },
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791203668722
+      }
+    ],
+    "4.2 Make `CoverArt` theme-aware and honest": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640596
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791265971671
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791268992312
+      }
+    ],
+    "4.3 Handle screenshot load failure explicitly": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640616
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791269007679
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791280217749
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791281443683
+      }
+    ],
+    "4.4 Rewrite `BrowserChrome` against `deployment`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640639
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791281458707
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791283457007
+      }
+    ],
+    "4.5 Move the disclaimer out of the device stage into the footer": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640664
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791283462526
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791286276503
+      }
+    ],
+    "4.6 Write `scripts/check-screens.mjs` and wire `prebuild`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640687
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791265973102
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791268993711
+      }
+    ],
+    "4.7 Add the professional links to the header and contact section": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640712
+      },
+      {
+        "executionId": "8120fefa-776c-482d-bb14-5dc4023487a0",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791351567486
+      },
+      {
+        "executionId": "079dba97-8da5-4ae9-8e75-203cc614c2d4",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791363544277
+      }
+    ],
+    "4.8 Add identity assets and share metadata": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640732
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791269008325
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791280220535
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791281445015
+      }
+    ],
+    "4.9 Implement `src/lib/analytics.js`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640760
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791265974132
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791268994536
+      }
+    ],
+    "4.10 Write property test for project record and imagery integrity": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640781
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791269009445
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791280218264
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791281445992
+      }
+    ],
+    "4.11 Write property test for the Device_Chrome lock biconditional": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640805
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791283463806
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791286277328
+      }
+    ],
+    "4.12 Write property test for external link safety": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640827
+      },
+      {
+        "executionId": "8120fefa-776c-482d-bb14-5dc4023487a0",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791351568702
+      },
+      {
+        "executionId": "8120fefa-776c-482d-bb14-5dc4023487a0",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791360278913
+      }
+    ],
+    "4.13 Write property test for the analytics payload allowlist": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640854
+      },
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791269010481
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791280219639
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791281447086
+      }
+    ],
+    "4.14 Write property test for token contrast floors": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640880
+      },
+      {
+        "executionId": "44957204-c8f8-4c53-86c9-ea09ba8f13a6",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791286283742
+      },
+      {
+        "executionId": "8120fefa-776c-482d-bb14-5dc4023487a0",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791349387090
+      },
+      {
+        "executionId": "8120fefa-776c-482d-bb14-5dc4023487a0",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791351560727
+      }
+    ],
+    "4.15 Write unit tests for the P0 failure paths": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640905
+      },
+      {
+        "executionId": "8120fefa-776c-482d-bb14-5dc4023487a0",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791360293029
+      },
+      {
+        "executionId": "079dba97-8da5-4ae9-8e75-203cc614c2d4",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791369556818
+      }
+    ],
+    "5. Checkpoint — P0 complete": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640935
+      },
+      {
+        "executionId": "079dba97-8da5-4ae9-8e75-203cc614c2d4",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791369574230
+      }
+    ],
+    "6.1 Extract the device cluster into `src/device/`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640969
+      }
+    ],
+    "6.2 Make the preview `aside` desktop-only and restructure the grid": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197640992
+      }
+    ],
+    "6.3 Build `ProjectDeck` with a per-card `DevicePreview`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641013
+      }
+    ],
+    "6.4 Add the deck position indicator and gesture-free controls": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641036
+      }
+    ],
+    "6.5 Correct the interaction hint text per presentation": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641061
+      }
+    ],
+    "6.6 Write unit tests for the deck": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641086
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998584995
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793095306268
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793162570497
+      }
+    ],
+    "7.1 Replace screenshot cropping with letterboxing": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641109
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585018
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998599212
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998750904
+      }
+    ],
+    "7.2 Add safe-area support and coarse-pointer touch targets": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641131
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585042
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998600105
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998752023
+      }
+    ],
+    "7.3 Collapse the mobile climber band": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641156
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585067
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792999106445
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793095298442
+      }
+    ],
+    "7.4 Write unit tests for the band collapse timer and reduced-motion branch": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641179
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585094
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793162578246
+      }
+    ],
+    "8. Checkpoint — mobile experience": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641203
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585126
+      }
+    ],
+    "9.1 Implement `useMediaFlags`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641226
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585150
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998763231
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792999100192
+      }
+    ],
+    "9.2 Implement `useProjectSelection`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641254
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585172
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792999107187
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793095299571
+      }
+    ],
+    "9.3 Implement `useOverlayStack`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641280
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585197
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793095307250
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793162571688
+      }
+    ],
+    "9.4 Implement `useKeyboardLayer` with the 7-rung precedence ladder": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641304
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585221
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793162579784
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793166873769
+      }
+    ],
+    "9.5 Add the skip link and apply the focus-ring token": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641328
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585247
+      }
+    ],
+    "9.6 Scroll and focus on keyboard selection": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641352
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585272
+      }
+    ],
+    "9.7 Write property test for keyboard precedence": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641377
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585297
+      }
+    ],
+    "9.8 Write property test for project stepping bounds": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641403
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585321
+      }
+    ],
+    "9.9 Write property test for keyboard parity": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641429
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585345
+      }
+    ],
+    "10.1 Implement `buildCommands()`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641450
+      }
+    ],
+    "10.2 Build the lazy `CommandPalette`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641477
+      }
+    ],
+    "10.3 Add the visible palette entry point and idle prefetch": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641498
+      }
+    ],
+    "10.4 Build the lazy `ShortcutSheet`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641522
+      }
+    ],
+    "10.5 Write property test for command derivation completeness": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641546
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585503
+      }
+    ],
+    "10.6 Write property test for command filter soundness and completeness": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641573
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585527
+      }
+    ],
+    "10.7 Write property test for highlight index wrapping": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641611
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585551
+      }
+    ],
+    "10.8 Write property test for the overlay contract": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641636
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585578
+      }
+    ],
+    "10.9 Write property test for theme propagation across surfaces": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641661
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585611
+      }
+    ],
+    "10.10 Write property test for Shortcut_Sheet completeness": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641683
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585634
+      }
+    ],
+    "11.1 Implement the pure gesture helpers in `src/lib`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641710
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585660
+      }
+    ],
+    "11.2 Wire drag-to-scrub with hit-test gesture arbitration": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641730
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585685
+      }
+    ],
+    "11.3 Build the lazy `Lightbox` zoomed view": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641755
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585712
+      }
+    ],
+    "11.4 Add hold-to-rotate on fine pointers": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641777
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585757
+      }
+    ],
+    "11.5 Add device-orientation parallax behind an explicit opt-in": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641799
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585779
+      }
+    ],
+    "11.6 Add keyboard screenshot controls and the reduced-motion branch": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641826
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585803
+      }
+    ],
+    "11.7 Write property test for the screenshot settle decision": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641849
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585828
+      }
+    ],
+    "11.8 Write property test for tap and drag disambiguation": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641872
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585857
+      }
+    ],
+    "11.9 Write property test for clamped pointer displacement": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641894
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585879
+      }
+    ],
+    "11.10 Write property test for the reduced-motion transition bound": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641916
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585903
+      }
+    ],
+    "12.1 Gate auto-advance on `shouldAutoAdvance`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641943
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585929
+      }
+    ],
+    "12.2 Render the pause control while auto-advance is live": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641964
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585954
+      }
+    ],
+    "12.3 Write property test for the auto-advance gate": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197641989
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585977
+      }
+    ],
+    "13.1 Wire path URLs into selection": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642011
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586001
+      }
+    ],
+    "13.2 Add the copy-link control": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642033
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586025
+      }
+    ],
+    "13.3 Write `scripts/prerender.mjs`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642060
+      }
+    ],
+    "13.4 Add `vercel.json`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642083
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586077
+      }
+    ],
+    "13.5 Write property test for history entry growth": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642107
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586101
+      }
+    ],
+    "13.6 Write property test for prerender completeness": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642130
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586125
+      }
+    ],
+    "14.1 Build `ClimberNav` section markers": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642153
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586152
+      }
+    ],
+    "14.2 Write property test for section and project reachability": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642181
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586175
+      }
+    ],
+    "15. Checkpoint — interaction layer": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642205
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586197
+      }
+    ],
+    "16.1 Add `vite-imagetools` and move screenshots into `src/assets/shots/`": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642242
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586223
+      }
+    ],
+    "16.2 Render `<picture>` with srcset, sizes and intrinsic dimensions": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642266
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586250
+      }
+    ],
+    "16.3 Narrow preloading and add hover intent": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642289
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586273
+      }
+    ],
+    "16.4 Make font loading non-blocking and verify chunk budgets": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642311
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586299
+      }
+    ],
+    "16.5 Write property test for image output completeness": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642331
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586329
+      }
+    ],
+    "16.6 Write property test for the preload neighbourhood": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642356
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586361
+      }
+    ],
+    "17.1 Build Tour Mode": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642378
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586396
+      }
+    ],
+    "17.2 Write property test for the tour schedule": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642404
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586421
+      }
+    ],
+    "17.3 Add the tactility layer": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642427
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586446
+      }
+    ],
+    "17.4 Add the easter eggs": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642449
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586470
+      }
+    ],
+    "17.5 Write property test for the easter-egg sequence matcher": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642477
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586495
+      }
+    ],
+    "17.6 Add the climber character reaction animation": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642502
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586521
+      }
+    ],
+    "17.7 Add the automated post-build performance check": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642527
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586546
+      }
+    ],
+    "18.1 Delete the dead files": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642549
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586570
+      }
+    ],
+    "19. Final checkpoint": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197642586
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586597
+      }
+    ],
+    "1. Align the requirements document with path-based deep links": [
+      {
+        "executionId": "456270c7-3f99-4619-84a9-366c8678746d",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791197742352
+      }
+    ],
+    "2. Foundation — test runner and shared modules": [
+      {
+        "executionId": "77831f6b-0684-4127-a827-22344afb1c0b",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791268990987
+      }
+    ],
+    "4. P0 — credibility and shareability": [
+      {
+        "executionId": "079dba97-8da5-4ae9-8e75-203cc614c2d4",
+        "chatSessionId": "sess_8cb3d269-88b9-40ac-8b5d-33c5b8934057",
+        "timestamp": 1791369557032
+      }
+    ],
+    "**Supply the resume PDF** — `RESUME.path` already resolves to `public/resume-riya-sharma-<yyyy-mm>.pdf`; the file itself is absent, so the download currently 404s. _Requirements: 5.2, 5.3_": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998584746
+      }
+    ],
+    "**Supply the GitHub profile URL** for `PROFILE.github`, which is `null` pending this. _Requirements: 5.1_": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998584790
+      }
+    ],
+    "**Supply the identity and Open Graph images** — `favicon.ico`, a 180 px `apple-touch-icon.png`, one 1200×630 site card at `public/og/site.png` under 300 KB, plus one per project at `public/og/<id>.png`. The markup referencing all of them is already in `index.html`. _Requirements: 5.4, 6.3, 6.7_": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998584826
+      }
+    ],
+    "**Confirm public reachability and the internal-tool label** for `business-ops` and `ocr-vision`, so `deployment.isPublic` and `deployment.label` state something true. The invented `ops-console.app/...` and `ocr-vision.app/...` addresses are already deleted. _Requirements: 3.1, 3.2, 3.4_": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998584861
+      }
+    ],
+    "6.2 Make `ProjectMatrix` desktop-only so the mobile DOM has one presentation": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998584893
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998597959
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998749962
+      }
+    ],
+    "6.3 Replace the deck's JS drag with a native scroll-snap container": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998584922
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998762369
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792999099249
+      }
+    ],
+    "6.4 Correct the deck controls so the swipe-free path is real": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998584947
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792999105044
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793095297269
+      }
+    ],
+    "6.5 Correct the `ProjectMatrix` interaction hint": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998584970
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793095305036
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793162569674
+      }
+    ],
+    "9.10 Wire the remaining analytics call sites": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585371
+      }
+    ],
+    "10.1 Extract `buildCommands()` into a pure, testable module": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585399
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793162580744
+      },
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793166872599
+      }
+    ],
+    "10.2 Fold the palette into the overlay contract": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585423
+      }
+    ],
+    "10.3 Code-split the palette and prefetch it": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585448
+      }
+    ],
+    "10.4 Extract the lazy `ShortcutSheet`": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998585478
+      }
+    ],
+    "13.3 Write `scripts/prerender.mjs` and wire both build scripts": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1792998586054
+      }
+    ],
+    "6. Mobile project deck": [
+      {
+        "executionId": "5afa98d8-e81d-49e9-a957-e22f5974447b",
+        "chatSessionId": "sess_63eeb9ad-a905-4359-8019-3417cc26de3c",
+        "timestamp": 1793162570540
+      }
+    ]
+  }
+}

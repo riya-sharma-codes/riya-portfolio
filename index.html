@@ -2,12 +2,75 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="description" content="Riya Sharma — React Native & Frontend Engineer. 3+ mobile apps shipped, 4 web apps delivered, 1st place SAS Tech Hackathon 2024." />
     <title>Riya Sharma — React Native & Frontend Engineer</title>
+
+    <!--
+      Share_Metadata (R6.1–R6.5). These values duplicate src/lib/shareMetadata.js
+      because a static document cannot import a module; src/lib/shareMetadata.test.js
+      fails if the two drift. scripts/prerender.mjs replaces the og:*, twitter:*,
+      canonical and JSON-LD blocks per project at build time (task 13.3), so this
+      document carries the generic site card only.
+    -->
+    <link rel="canonical" href="https://riya-portfolio.vercel.app/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Riya Sharma" />
+    <meta property="og:title" content="Riya Sharma — React Native & Frontend Engineer" />
+    <meta property="og:description" content="Riya Sharma — React Native & Frontend Engineer. 3+ mobile apps shipped, 4 web apps delivered, 1st place SAS Tech Hackathon 2024." />
+    <meta property="og:url" content="https://riya-portfolio.vercel.app/" />
+    <meta property="og:image" content="https://riya-portfolio.vercel.app/og/site.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Riya Sharma — React Native & Frontend Engineer" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Riya Sharma — React Native & Frontend Engineer" />
+    <meta name="twitter:description" content="Riya Sharma — React Native & Frontend Engineer. 3+ mobile apps shipped, 4 web apps delivered, 1st place SAS Tech Hackathon 2024." />
+    <meta name="twitter:image" content="https://riya-portfolio.vercel.app/og/site.png" />
+    <meta name="twitter:image:alt" content="Riya Sharma — React Native & Frontend Engineer" />
+
+    <!--
+      Identity assets (R5.4). The SVG is listed first so browsers that support it
+      prefer it; favicon.ico stays as the fallback for those that do not. Both .ico
+      and the touch icon are pending owner content — the links are declared now so
+      the gap is a missing file, not missing markup.
+    -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Riya Sharma",
+        "jobTitle": "React Native & React.js Engineer",
+        "url": "https://riya-portfolio.vercel.app/",
+        "email": "mailto:riya.sharma.aboutme@gmail.com",
+        "description": "I design, build and ship production mobile and web applications across healthcare, corporate wellness, CRM and business operations. I've delivered 3 React Native apps to the App Store and Play Store and 4 production React.js web apps, and I'm currently leading frontend development on a TypeScript employee-health platform built on Zustand, TanStack React Query and React Navigation.",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Eleven Bay · SAS Techstudio"
+        },
+        "knowsAbout": [
+          "React Native CLI",
+          "TypeScript",
+          "Zustand",
+          "TanStack Query",
+          "MMKV",
+          "Apple Health / Health Connect"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/riyaa-sharmaa/"
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -1,0 +1,6 @@
+# Served from the site root (R6.6). Everything here is public by design, so
+# crawling is unrestricted; the sitemap line is what the crawlers actually need.
+User-agent: *
+Allow: /
+
+Sitemap: https://riya-portfolio.vercel.app/sitemap.xml
