@@ -26,7 +26,7 @@ import { PROJECTS } from "../data/projects.js";
  * once a custom domain is live — the canonical link, the Open Graph `og:url`
  * and `scripts/prerender.mjs` all read it from here rather than hardcoding one.
  */
-export const SITE_ORIGIN = "https://riya-portfolio.vercel.app";
+export const SITE_ORIGIN = "https://riya-portfolio-five-ruby.vercel.app";
 
 /** Path segment that namespaces every Deep_Link. */
 const PROJECTS_SEGMENT = "projects";

@@ -20,10 +20,8 @@ import {
 } from "lucide-react";
 
 /**
- * `github` is null until the owner supplies the profile URL. Consumers must
- * treat null as "no link to render" rather than falling back to a guess — an
- * invented URL would be a broken credibility claim, which is exactly what this
- * field exists to fix.
+ * `github` may be null; consumers must treat null as "no link to render"
+ * rather than falling back to a guess.
  */
 export const PROFILE = {
   name: "Riya Sharma",
@@ -36,13 +34,13 @@ export const PROFILE = {
     "I design, build and ship production mobile and web applications across healthcare, corporate wellness, CRM and business operations. I've delivered 3 React Native apps to the App Store and Play Store and 4 production React.js web apps, and I'm currently leading frontend development on a TypeScript employee-health platform built on Zustand, TanStack React Query and React Navigation.",
   email: "riya.sharma.aboutme@gmail.com",
   linkedin: "https://www.linkedin.com/in/riyaa-sharmaa/",
-  /** @type {?string} Pending owner content — see tasks.md "Owner Content Tasks". */
-  github: null,
+  /** @type {?string} */
+  github: "https://github.com/riya-sharma-codes",
   coreStack: ["React Native CLI", "TypeScript", "Zustand", "TanStack Query", "MMKV", "Apple Health / Health Connect"],
 };
 
 /** Resume version, `yyyy-mm`. Bump this when a new PDF is supplied. */
-const RESUME_VERSION = "2025-05";
+const RESUME_VERSION = "2026-11";
 
 /** `riya-sharma` — the name as it appears in file paths. */
 const NAME_SLUG = PROFILE.name.toLowerCase().replace(/\s+/g, "-");

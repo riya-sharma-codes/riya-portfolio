@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://riya-portfolio.vercel.app/sitemap.xml
+Sitemap: https://riya-portfolio-five-ruby.vercel.app/sitemap.xml

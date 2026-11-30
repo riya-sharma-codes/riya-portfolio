@@ -31,8 +31,8 @@ This plan was re-checked against the working tree. Corrections made to the previ
 These cannot be completed by writing code. The code tasks below are built to ship without them — missing imagery renders the honest `CoverArt` placeholder, `PROFILE.github` is `null` so no link is rendered rather than a guessed one, and the build check never fails on a deliberately empty `screens` array — but the gaps stay visible until these land.
 
 - [ ] **Supply the three missing screenshots** — `crm-home.png`, `business-ops-web.png`, `ocr-web.png`. Highest-value gap: `ocr-vision` is the hackathon-winning project and currently shows no evidence at all. Drop files in `src/assets/shots/` once task 16.1 moves the pipeline there. _Requirements: 1.1_
-- [ ] **Supply the resume PDF** — `RESUME.path` already resolves to `public/resume-riya-sharma-<yyyy-mm>.pdf`; the file itself is absent, so the download currently 404s. _Requirements: 5.2, 5.3_
-- [ ] **Supply the GitHub profile URL** for `PROFILE.github`, which is `null` pending this. _Requirements: 5.1_
+- [x] **Supply the resume PDF** — `RESUME.path` already resolves to `public/resume-riya-sharma-<yyyy-mm>.pdf`; the file itself is absent, so the download currently 404s. _Requirements: 5.2, 5.3_
+- [x] **Supply the GitHub profile URL** for `PROFILE.github`, which is `null` pending this. _Requirements: 5.1_
 - [ ] **Supply the identity and Open Graph images** — `favicon.ico`, a 180 px `apple-touch-icon.png`, one 1200×630 site card at `public/og/site.png` under 300 KB, plus one per project at `public/og/<id>.png`. The markup referencing all of them is already in `index.html`. _Requirements: 5.4, 6.3, 6.7_
 - [ ] **Confirm public reachability and the internal-tool label** for `business-ops` and `ocr-vision`, so `deployment.isPublic` and `deployment.label` state something true. The invented `ops-console.app/...` and `ocr-vision.app/...` addresses are already deleted. _Requirements: 3.1, 3.2, 3.4_
 
